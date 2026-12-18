@@ -1,0 +1,370 @@
+2026-12-17 21:56:53.833 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - Starting CustomerServiceApplication using Java 21.0.6 with PID 28192 (C:\TurfManagementSystem-main\customer-service\target\classes started by atharv in C:\TurfManagementSystem-main\customer-service)
+2026-12-17 21:56:53.848 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-17 21:56:53.945 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-17 21:56:53.949 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-17 21:56:56.064 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-17 21:56:56.370 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 286 ms. Found 1 JPA repository interface.
+2026-12-17 21:56:57.082 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.cloud.context.scope.GenericScope - BeanFactory id=46fb693d-2173-351e-acd2-2697870e1560
+2026-12-17 21:56:58.424 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-12-17 21:56:58.457 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 21:56:58.458 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-17 21:56:58.582 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4632 ms
+2026-12-17 21:56:59.314 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-17 21:56:59.422 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-17 21:57:00.328 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-17 21:57:00.392 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-17 21:57:01.071 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1cd52cfc
+2026-12-17 21:57:01.075 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-17 21:57:01.237 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/turf_customer_db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: turf_customer_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-17 21:57:02.937 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-17 21:57:04.212 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-17 21:57:04.569 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-17 21:57:05.370 WARN  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-17 21:57:05.760 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.s.c.a.a.c.AuthenticationConfiguration$DefaultPasswordEncoderAuthenticationManagerBuilder - No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-12-17 21:57:06.181 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-12-17 21:57:07.963 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-12-17 21:57:08.092 WARN  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-17 21:57:08.111 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver - Exposing 2 endpoints beneath base path '/actuator'
+2026-12-17 21:57:08.252 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-12-17 21:57:08.297 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-12-17 21:57:08.303 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-17 21:57:08.320 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-12-17 21:57:08.320 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-12-17 21:57:08.321 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-12-17 21:57:08.322 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Application is null : false
+2026-12-17 21:57:08.322 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-12-17 21:57:08.322 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-12-17 21:57:08.323 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-12-17 21:57:09.129 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - The response status is 200
+2026-12-17 21:57:09.134 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-12-17 21:57:09.138 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-17 21:57:09.141 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1797524829140 with initial instances count: 0
+2026-12-17 21:57:09.157 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry - Registering application CUSTOMER-SERVICE with eureka with status UP
+2026-12-17 21:57:09.158 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1797524829158, current=UP, previous=STARTING]
+2026-12-17 21:57:09.162 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084: registering service...
+2026-12-17 21:57:09.208 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/'
+2026-12-17 21:57:09.210 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8084
+2026-12-17 21:57:09.292 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - Started CustomerServiceApplication in 16.431 seconds (process running for 17.861)
+2026-12-17 21:57:09.512 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084 - registration status: 204
+2026-12-17 21:57:39.144 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-12-17 21:57:39.147 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-12-17 21:57:39.147 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-12-17 21:57:39.148 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Application is null : false
+2026-12-17 21:57:39.148 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-12-17 21:57:39.149 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Application version is -1: false
+2026-12-17 21:57:39.149 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-12-17 21:57:39.198 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient - The response status is 200
+2026-12-17 22:03:11.131 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - Starting CustomerServiceApplication using Java 21.0.6 with PID 19144 (C:\TurfManagementSystem-main\customer-service\target\classes started by atharv in C:\TurfManagementSystem-main\customer-service)
+2026-12-17 22:03:11.139 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-17 22:03:11.254 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-17 22:03:11.255 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-17 22:03:13.748 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-17 22:03:14.132 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 365 ms. Found 1 JPA repository interface.
+2026-12-17 22:03:14.985 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.cloud.context.scope.GenericScope - BeanFactory id=46fb693d-2173-351e-acd2-2697870e1560
+2026-12-17 22:03:16.750 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-12-17 22:03:16.782 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 22:03:16.783 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-17 22:03:16.933 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 5678 ms
+2026-12-17 22:03:17.984 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-17 22:03:18.129 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-17 22:03:19.347 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-17 22:03:19.434 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-17 22:03:20.291 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@10b5b80d
+2026-12-17 22:03:20.294 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-17 22:03:20.469 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/turf_customer_db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: turf_customer_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-17 22:03:22.697 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-17 22:03:22.854 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-17 22:03:23.437 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-17 22:03:24.695 WARN  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-17 22:03:25.148 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.s.c.a.a.c.AuthenticationConfiguration$DefaultPasswordEncoderAuthenticationManagerBuilder - No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-12-17 22:03:25.662 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-12-17 22:03:27.684 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-12-17 22:03:27.831 WARN  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-17 22:03:27.862 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver - Exposing 2 endpoints beneath base path '/actuator'
+2026-12-17 22:03:28.062 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-12-17 22:03:28.128 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-12-17 22:03:28.142 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-17 22:03:28.164 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-12-17 22:03:28.164 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-12-17 22:03:28.164 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-12-17 22:03:28.164 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Application is null : false
+2026-12-17 22:03:28.165 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-12-17 22:03:28.165 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-12-17 22:03:28.165 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-12-17 22:03:28.891 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - The response status is 200
+2026-12-17 22:03:28.894 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-12-17 22:03:28.898 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-17 22:03:28.902 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1797525208900 with initial instances count: 1
+2026-12-17 22:03:28.917 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry - Registering application CUSTOMER-SERVICE with eureka with status UP
+2026-12-17 22:03:28.918 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1797525208918, current=UP, previous=STARTING]
+2026-12-17 22:03:28.923 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084: registering service...
+2026-12-17 22:03:28.970 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/'
+2026-12-17 22:03:28.972 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8084
+2026-12-17 22:03:29.023 INFO  [CUSTOMER-SERVICE] [correlationId=none] [restartedMain] c.t.customer.CustomerServiceApplication - Started CustomerServiceApplication in 19.064 seconds (process running for 20.849)
+2026-12-17 22:03:29.036 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084 - registration status: 204
+2026-12-17 22:05:36.421 INFO  [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17 22:05:36.422 INFO  [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-17 22:05:36.427 INFO  [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-12-17 22:05:36.470 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.security.web.FilterChainProxy - Securing GET /v3/api-docs
+2026-12-17 22:05:36.496 TRACE [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Did not process request since did not find bearer token
+2026-12-17 22:05:36.503 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-17 22:05:36.517 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-1] o.s.security.web.FilterChainProxy - Secured GET /v3/api-docs
+2026-12-17 22:05:37.326 INFO  [CUSTOMER-SERVICE] [correlationId=df79d11b-927e-4a4f-ab3c-2c496bc747e1] [http-nio-8084-exec-1] o.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 721 ms
+2026-12-17 22:08:28.177 INFO  [CUSTOMER-SERVICE] [correlationId=none] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-17 22:09:05.933 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-3] o.s.security.web.FilterChainProxy - Securing POST /api/customers/register
+2026-12-17 22:09:05.935 TRACE [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-3] o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Did not process request since did not find bearer token
+2026-12-17 22:09:05.936 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-17 22:09:05.937 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-3] o.s.security.web.FilterChainProxy - Secured POST /api/customers/register
+2026-12-17 22:09:06.305 WARN  [CUSTOMER-SERVICE] [correlationId=767fcc5a-0605-447e-b455-3191a9f59556] [http-nio-8084-exec-3] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.turfmanagement.customer.dto.CustomerResponse> com.turfmanagement.customer.controller.CustomerController.registerCustomer(com.turfmanagement.customer.dto.CustomerRegistrationRequest): [Field error in object 'customerRegistrationRequest' on field 'password': rejected value [Password123]; codes [Pattern.customerRegistrationRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [customerRegistrationRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7952160f,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,100}$]; default message [Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character]] ]
+2026-12-17 22:09:08.425 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-4] o.s.security.web.FilterChainProxy - Securing POST /api/customers/register
+2026-12-17 22:09:08.427 TRACE [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-4] o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Did not process request since did not find bearer token
+2026-12-17 22:09:08.428 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-17 22:09:08.428 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-4] o.s.security.web.FilterChainProxy - Secured POST /api/customers/register
+2026-12-17 22:09:08.439 WARN  [CUSTOMER-SERVICE] [correlationId=cbb8d2bd-9b37-478b-b13c-7c5f784a14f3] [http-nio-8084-exec-4] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.turfmanagement.customer.dto.CustomerResponse> com.turfmanagement.customer.controller.CustomerController.registerCustomer(com.turfmanagement.customer.dto.CustomerRegistrationRequest): [Field error in object 'customerRegistrationRequest' on field 'password': rejected value [Password123]; codes [Pattern.customerRegistrationRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [customerRegistrationRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7952160f,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,100}$]; default message [Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character]] ]
+2026-12-17 22:09:36.652 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-5] o.s.security.web.FilterChainProxy - Securing POST /api/customers/register
+2026-12-17 22:09:36.653 TRACE [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-5] o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Did not process request since did not find bearer token
+2026-12-17 22:09:36.654 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-17 22:09:36.655 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-5] o.s.security.web.FilterChainProxy - Secured POST /api/customers/register
+2026-12-17 22:09:36.664 INFO  [CUSTOMER-SERVICE] [correlationId=73cb4b61-47ab-47b3-9cca-f001a9ed187e] [http-nio-8084-exec-5] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] CONTROLLER_REQUEST method=CustomerController.registerCustomer arguments=[CustomerRegistrationRequest{REDACTED}]
+2026-12-17 22:09:36.665 INFO  [CUSTOMER-SERVICE] [correlationId=73cb4b61-47ab-47b3-9cca-f001a9ed187e] [http-nio-8084-exec-5] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_START method=CustomerServiceImpl.registerCustomer arguments=[CustomerRegistrationRequest{REDACTED}]
+2026-12-17 22:09:38.255 INFO  [CUSTOMER-SERVICE] [correlationId=73cb4b61-47ab-47b3-9cca-f001a9ed187e] [http-nio-8084-exec-5] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_SUCCESS method=CustomerServiceImpl.registerCustomer result=CustomerResponse
+2026-12-17 22:09:38.256 INFO  [CUSTOMER-SERVICE] [correlationId=73cb4b61-47ab-47b3-9cca-f001a9ed187e] [http-nio-8084-exec-5] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] CONTROLLER_RESPONSE method=CustomerController.registerCustomer result=ResponseEntity
+2026-12-17 22:10:12.909 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-6] o.s.security.web.FilterChainProxy - Securing POST /api/customers/login
+2026-12-17 22:10:12.911 TRACE [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-6] o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Did not process request since did not find bearer token
+2026-12-17 22:10:12.912 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-17 22:10:12.913 DEBUG [CUSTOMER-SERVICE] [correlationId=none] [http-nio-8084-exec-6] o.s.security.web.FilterChainProxy - Secured POST /api/customers/login
+2026-12-17 22:10:12.927 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] CONTROLLER_REQUEST method=CustomerController.loginCustomer arguments=[CustomerLoginRequest{REDACTED}]
+2026-12-17 22:10:12.927 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_START method=CustomerServiceImpl.loginCustomer arguments=[CustomerLoginRequest{REDACTED}]
+2026-12-17 22:10:13.121 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_START method=JwtService.generateToken arguments=[Customer]
+2026-12-17 22:10:13.157 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_SUCCESS method=JwtService.generateToken result=String
+2026-12-17 22:10:13.158 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] SERVICE_SUCCESS method=CustomerServiceImpl.loginCustomer result=CustomerLoginResponse
+2026-12-17 22:10:13.158 INFO  [CUSTOMER-SERVICE] [correlationId=5f838d4e-bbbf-44fc-b5d6-7d99a862644e] [http-nio-8084-exec-6] c.t.customer.logging.LoggingAspect - [CUSTOMER-SERVICE] CONTROLLER_RESPONSE method=CustomerController.loginCustomer result=ResponseEntity
+2026-12-17 22:13:12.802 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application CUSTOMER-SERVICE with eureka with status DOWN
+2026-12-17 22:13:12.803 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1797525792803, current=DOWN, previous=UP]
+2026-12-17 22:13:12.803 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084: registering service...
+2026-12-17 22:13:12.814 INFO  [CUSTOMER-SERVICE] [correlationId=none] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084 - registration status: 204
+2026-12-17 22:13:12.815 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-17 22:13:12.905 INFO  [CUSTOMER-SERVICE] [correlationId=none] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-17 22:13:12.936 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-17 22:13:12.947 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-17 22:13:12.975 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-17 22:13:12.980 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-12-17 22:13:15.983 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-12-17 22:13:16.023 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.createResourceAccessException(DefaultRestClient.java:779)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:624)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchange(DefaultRestClient.java:572)
+	at org.springframework.web.client.RestClient$RequestHeadersSpec.exchange(RestClient.java:747)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.executeAndExtract(DefaultRestClient.java:924)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toBodilessEntity(DefaultRestClient.java:888)
+	at org.springframework.cloud.netflix.eureka.http.RestClientEurekaHttpClient.cancel(RestClientEurekaHttpClient.java:73)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:90)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:934)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:915)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:453)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:411)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:237)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:200)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:193)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:209)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:795)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:745)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1507)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:704)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1500)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1246)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1207)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:176)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1153)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:219)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:547)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:87)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeWithRequestAndBody(AbstractBufferingClientHttpRequest.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest$EndOfChainRequestExecution.execute(InterceptingClientHttpRequest.java:102)
+	at org.springframework.cloud.netflix.eureka.http.RestClientTransportClientFactory.lambda$newClient$2(RestClientTransportClientFactory.java:98)
+	at org.springframework.http.client.ClientHttpRequestInterceptor.lambda$apply$0(ClientHttpRequestInterceptor.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:73)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:50)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:614)
+	... 39 common frames omitted
+2026-12-17 22:13:16.051 WARN  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-12-17 22:13:16.110 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.createResourceAccessException(DefaultRestClient.java:779)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:624)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchange(DefaultRestClient.java:572)
+	at org.springframework.web.client.RestClient$RequestHeadersSpec.exchange(RestClient.java:747)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.executeAndExtract(DefaultRestClient.java:924)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toBodilessEntity(DefaultRestClient.java:888)
+	at org.springframework.cloud.netflix.eureka.http.RestClientEurekaHttpClient.cancel(RestClientEurekaHttpClient.java:73)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:79)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:934)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:915)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:453)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:411)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:237)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:200)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:193)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:209)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:795)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:745)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1507)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:704)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1500)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1246)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1207)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:176)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1153)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:219)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:547)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:87)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeWithRequestAndBody(AbstractBufferingClientHttpRequest.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest$EndOfChainRequestExecution.execute(InterceptingClientHttpRequest.java:102)
+	at org.springframework.cloud.netflix.eureka.http.RestClientTransportClientFactory.lambda$newClient$2(RestClientTransportClientFactory.java:98)
+	at org.springframework.http.client.ClientHttpRequestInterceptor.lambda$apply$0(ClientHttpRequestInterceptor.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:73)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:50)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:614)
+	... 40 common frames omitted
+2026-12-17 22:13:16.119 WARN  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-12-17 22:13:16.120 ERROR [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient - DiscoveryClient_CUSTOMER-SERVICE/CUSTOMER-SERVICE:8084 - de-registration failedCannot execute request on any known server
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:934)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:915)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:453)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:411)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:237)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:200)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:193)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:209)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:795)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:745)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1507)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:704)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1500)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1246)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1207)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:176)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1153)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-17 22:13:16.123 INFO  [CUSTOMER-SERVICE] [correlationId=none] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient

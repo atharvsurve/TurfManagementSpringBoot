@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="3. TurfServiceApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.turfmanagement.turf_service.TurfServiceApplication" />
+    <module name="turf-service" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/turf-service" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

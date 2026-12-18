@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="1. EurekaServiceApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.turfmanagement.eureka_service.EurekaServiceApplication" />
+    <module name="eureka-service" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/eureka-service" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
