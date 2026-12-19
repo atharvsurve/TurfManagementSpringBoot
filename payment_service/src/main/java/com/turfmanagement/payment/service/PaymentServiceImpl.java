@@ -9,10 +9,10 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import com.razorpay.Order;
-import com.razorpay.RazorpayClient;
 import com.razorpay.RazorpayException;
 import com.razorpay.Utils;
 import com.turfmanagement.payment.client.BookingServiceClient;
+import com.turfmanagement.payment.client.RazorpayGatewayClient;
 import com.turfmanagement.payment.dto.request.CreatePaymentRequest;
 import com.turfmanagement.payment.dto.request.UpdateBookingStatusRequest;
 import com.turfmanagement.payment.dto.request.VerifyPaymentRequest;
@@ -40,6 +40,8 @@ public class PaymentServiceImpl
     private final PaymentRepository paymentRepository;
 
     private final BookingServiceClient bookingServiceClient;
+
+    private final RazorpayGatewayClient razorpayGatewayClient;
 
     @Value("${razorpay.key.id}")
     private String keyId;
@@ -177,40 +179,17 @@ public class PaymentServiceImpl
             }
 
             /*
-             * Create the Razorpay order.
+             * Create the Razorpay order via resilient gateway client.
              */
-            RazorpayClient razorpayClient =
-                    new RazorpayClient(
-                            keyId,
-                            keySecret
-                    );
-
             long amountInPaise =
                     Math.round(
                             booking.getAmount() * 100
                     );
 
-            JSONObject orderRequest =
-                    new JSONObject();
-
-            orderRequest.put(
-                    "amount",
-                    amountInPaise
-            );
-
-            orderRequest.put(
-                    "currency",
-                    "INR"
-            );
-
-            orderRequest.put(
-                    "receipt",
-                    "booking_" + booking.getBookingId()
-            );
-
             Order razorpayOrder =
-                    razorpayClient.orders.create(
-                            orderRequest
+                    razorpayGatewayClient.createOrder(
+                            amountInPaise,
+                            booking.getBookingId()
                     );
 
             String razorpayOrderId =
